@@ -1,0 +1,799 @@
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #020b2d;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ========================
+   BOTÃO VOLTAR
+======================== */
+
+.barra-voltar {
+  width: 100%;
+  padding: 20px 8%;
+  background: #020b2d;
+}
+
+.btn-voltar {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 24px;
+  border-radius: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-voltar:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+/* ========================
+   HERO
+======================== */
+
+.hero-saude {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #071433, #020b2d);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 8%;
+  text-align: center;
+}
+
+.hero-conteudo {
+  max-width: 950px;
+}
+
+.mini-etiqueta {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 30px;
+  border: 1px solid rgba(0, 195, 255, 0.3);
+  color: #59d9ff;
+  font-size: 12px;
+  margin-bottom: 30px;
+}
+
+.hero-conteudo h1 {
+  color: white;
+  font-size: 82px;
+  line-height: 0.95;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 30px;
+}
+
+.hero-conteudo h1 span {
+  display: block;
+  color: #1ed6ff;
+}
+
+.hero-conteudo h1 em {
+  display: block;
+  color: #9ea7c8;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.texto-hero-principal {
+  max-width: 950px;
+  margin: 25px auto 22px;
+  color: #dfe8ff;
+  font-size: 19px;
+  line-height: 2;
+}
+
+.texto-hero-secundario {
+  max-width: 900px;
+  margin: 0 auto 45px;
+  color: #9db2f0;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* BOTÕES */
+
+.grupo-botoes {
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-primario,
+.btn-secundario {
+  padding: 15px 28px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-primario {
+  background: linear-gradient(90deg, #00cfff, #1b8dff);
+  color: white;
+}
+
+.btn-secundario {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.btn-primario:hover,
+.btn-secundario:hover {
+  transform: translateY(-3px);
+}
+
+/* ========================
+   SOBRE
+======================== */
+
+.secao-sobre {
+  padding: 120px 8%;
+  text-align: center;
+}
+
+.titulo-secao span {
+  color: #4faeff;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.titulo-secao h2 {
+  color: white;
+  font-size: 58px;
+  line-height: 1;
+  font-family: 'Playfair Display', serif;
+  max-width: 800px;
+  margin: 25px auto;
+}
+
+.titulo-secao h2 strong {
+  display: block;
+  color: #22d4ff;
+}
+
+.texto-sobre-principal {
+  max-width: 950px;
+  color: #d7e3ff;
+  font-size: 17px;
+  line-height: 2;
+  margin: 0 auto 28px;
+}
+
+.texto-sobre-secundario {
+  max-width: 900px;
+  color: #8ea5ea;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0 auto 55px;
+}
+
+/* TOPICOS */
+
+.lista-topicos {
+  margin-top: 55px;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.card-topico {
+  background: #09163d;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 18px 24px;
+  border-radius: 14px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.card-topico i {
+  color: #27d7ff;
+}
+
+/* ========================
+   ESTATÍSTICAS
+======================== */
+
+.secao-estatisticas {
+  padding: 100px 8%;
+}
+
+.titulo-estatisticas {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.titulo-estatisticas span {
+  color: #4faeff;
+  font-size: 11px;
+}
+
+.titulo-estatisticas h2 {
+  color: white;
+  font-size: 54px;
+  font-family: 'Playfair Display', serif;
+  margin-top: 12px;
+}
+
+.titulo-estatisticas strong {
+  color: #1ed6ff;
+}
+
+.grade-estatisticas {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.card-estatistica {
+  background: #08153a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 28px;
+}
+
+.numero-item {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #102861;
+  color: #27d7ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.card-estatistica h3 {
+  color: white;
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.card-estatistica p {
+  color: #aab6d8;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.card-estatistica small {
+  color: #5b77c5;
+}
+
+/* ========================
+   PILARES
+======================== */
+
+.secao-pilares {
+  padding: 90px 8%;
+}
+
+.topo-pilares {
+  margin-bottom: 50px;
+}
+
+.etiqueta-pilares {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 30px;
+  border: 1px solid #0ea5ff;
+  color: #32c4ff;
+  font-size: 12px;
+}
+
+.topo-pilares h2 {
+  color: white;
+  font-size: 62px;
+  line-height: 1;
+  margin: 25px 0 20px;
+  font-family: 'Playfair Display', serif;
+}
+
+.topo-pilares p {
+  max-width: 760px;
+  color: #8ea4dc;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+.grade-pilares {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.card-pilar {
+  background: #08163f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+  padding: 28px;
+  transition: 0.3s;
+}
+
+.card-pilar:hover {
+  transform: translateY(-6px);
+  border-color: #129dff;
+}
+
+.icone-pilar {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background: #0c2b69;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #19c1ff;
+  font-size: 20px;
+  margin-bottom: 24px;
+}
+
+.card-pilar h3 {
+  color: white;
+  font-size: 30px;
+  margin-bottom: 18px;
+}
+
+.descricao-pilar {
+  color: #b7c7ef;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.linha-pilar {
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin-bottom: 22px;
+}
+
+.texto-pilar {
+  color: #92a6d9;
+  line-height: 1.9;
+  margin-bottom: 24px;
+}
+
+.card-pilar ul {
+  list-style: none;
+}
+
+.card-pilar ul li {
+  color: #d5e4ff;
+  margin-bottom: 14px;
+  position: relative;
+  padding-left: 24px;
+  line-height: 1.7;
+}
+
+.card-pilar ul li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #13bfff;
+}
+
+/* ========================
+   SEÇÕES GERAIS
+======================== */
+
+.secao-pagina {
+  width: 100%;
+  min-height: 100vh;
+  padding: 110px 8%;
+}
+
+.topo-secao {
+  margin-bottom: 70px;
+}
+
+.topo-secao span {
+  color: #7f8dbd;
+  letter-spacing: 4px;
+  font-size: 12px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.topo-secao span.destaque {
+  padding: 10px 18px;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #9ba7ca;
+  font-size: 13px;
+  letter-spacing: 0;
+}
+
+.topo-secao h2 {
+  color: white;
+  font-size: 72px;
+  line-height: 0.95;
+  margin-top: 20px;
+  font-family: 'Playfair Display', serif;
+}
+
+.topo-secao h2 strong {
+  color: #14c8ff;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.topo-secao p {
+  max-width: 900px;
+  color: #95a8d9;
+  line-height: 1.9;
+  font-size: 17px;
+  margin-top: 28px;
+  margin-bottom: 70px;
+}
+
+/* ========================
+   LINHA DO TEMPO
+======================== */
+
+.linha-do-tempo {
+  position: relative;
+  padding-left: 55px;
+}
+
+.linha-do-tempo::before {
+  content: '';
+  position: absolute;
+  left: 11px;
+  top: 0;
+  width: 2px;
+  height: 100%;
+  background: #0d9eff;
+}
+
+.item-tempo {
+  position: relative;
+  margin-bottom: 38px;
+}
+
+.ponto-tempo {
+  position: absolute;
+  left: -55px;
+  top: 34px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #11c9ff;
+  background: #020b2d;
+}
+
+.card-tempo {
+  background: #08163f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 28px 30px;
+  transition: 0.3s;
+}
+
+.card-tempo:hover {
+  transform: translateY(-4px);
+  border-color: #12b8ff;
+}
+
+.card-tempo h3 {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.card-tempo h3 span {
+  color: #18d0ff;
+  font-size: 22px;
+  font-family: 'Playfair Display', serif;
+}
+
+.card-tempo p {
+  color: #92a6d9;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+/* ========================
+   SUS
+======================== */
+
+.grade-sus {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 55px;
+}
+
+.card-sus {
+  background: #08163f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 24px;
+  transition: 0.3s;
+}
+
+.card-sus:hover {
+  transform: translateY(-5px);
+  border-color: #12bfff;
+}
+
+.numero-sus {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #0c2d68;
+  color: #12d1ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.card-sus h3 {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+
+.card-sus p {
+  color: #91a4d7;
+  line-height: 1.9;
+}
+
+/* DIREITOS */
+
+.caixa-direitos {
+  background: #08163f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+  padding: 34px;
+}
+
+.titulo-direitos {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.icone-direitos {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #0c2d68;
+  color: #11d2ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.titulo-direitos h3 {
+  color: white;
+  font-size: 30px;
+}
+
+.descricao-direitos {
+  color: #93a6d8;
+  line-height: 1.8;
+  margin-bottom: 32px;
+}
+
+.grade-direitos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.item-direito {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  padding: 16px 18px;
+  color: #d8e4ff;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  line-height: 1.6;
+}
+
+.item-direito i {
+  color: #11d2ff;
+}
+
+/* ========================
+   OMS
+======================== */
+
+.grade-oms {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 26px;
+}
+
+.card-oms {
+  background: #f2f2f2;
+  border-radius: 22px;
+  padding: 26px;
+  transition: 0.3s;
+}
+
+.card-oms:hover {
+  transform: translateY(-5px);
+}
+
+.cabecalho-oms {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.icone-oms {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #14cfff;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.cabecalho-oms h3 {
+  color: #15213d;
+  font-size: 24px;
+}
+
+.cabecalho-oms small {
+  color: #7d87a4;
+  font-size: 13px;
+}
+
+.citacao-oms {
+  color: #47506b;
+  line-height: 1.9;
+  font-size: 17px;
+  margin-bottom: 24px;
+}
+
+.linha-oms {
+  width: 100%;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+}
+
+.texto-oms {
+  color: #707a98;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+/* ========================
+   RESPONSIVO
+======================== */
+
+@media (max-width: 900px) {
+
+  .hero-conteudo h1 {
+    font-size: 58px;
+  }
+
+  .grade-estatisticas,
+  .grade-pilares {
+    grid-template-columns: 1fr;
+  }
+
+  .topo-pilares h2 {
+    font-size: 42px;
+  }
+
+  .topo-secao h2 {
+    font-size: 48px;
+  }
+
+  .linha-do-tempo {
+    padding-left: 35px;
+  }
+
+  .ponto-tempo {
+    left: -35px;
+  }
+
+  .grade-sus {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grade-oms {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .hero-saude {
+    padding: 100px 20px;
+  }
+
+  .secao-sobre,
+  .secao-estatisticas,
+  .secao-pilares {
+    padding: 80px 20px;
+  }
+
+  .secao-pagina {
+    padding: 80px 20px;
+  }
+
+  .hero-conteudo h1 {
+    font-size: 44px;
+  }
+
+  .titulo-secao h2,
+  .titulo-estatisticas h2,
+  .topo-pilares h2 {
+    font-size: 38px;
+  }
+
+  .topo-secao h2 {
+    font-size: 40px;
+  }
+
+  .texto-hero-principal {
+    font-size: 16px;
+  }
+
+  .texto-hero-secundario,
+  .texto-sobre-principal,
+  .texto-sobre-secundario {
+    font-size: 14px;
+  }
+
+  .card-tempo h3 {
+    font-size: 18px;
+  }
+
+  .card-tempo p {
+    font-size: 14px;
+  }
+
+  .grade-sus,
+  .grade-direitos {
+    grid-template-columns: 1fr;
+  }
+
+  .titulo-direitos {
+    align-items: flex-start;
+  }
+
+  .titulo-direitos h3 {
+    font-size: 24px;
+  }
+
+}
